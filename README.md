@@ -1,4 +1,4 @@
-# didactice
+# legendary
 
 ## これは何？
 
