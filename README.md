@@ -1,4 +1,4 @@
-# Steppy
+# Architecture
 
 ## これは何？
 
