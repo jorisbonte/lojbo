@@ -1,4 +1,4 @@
-# PusherChat
+# Sciurus17
 
 ## これは何？
 
