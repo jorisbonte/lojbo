@@ -1,4 +1,4 @@
-# なでしこ3貯蔵庫 (nako3storage)
+# Steppy
 
 ## これは何？
 
@@ -6,13 +6,13 @@
  - なでしこ3のプログラムやリソースの保存・読込を手軽に行うためのWebサービス。
  - なでしこのサイトで運用しているものの、自分のサイトで運用したい場合も手軽に利用できる。
 
-## 現在運用中の『なでしこ3貯蔵庫(nako3storage)』
+## 現在運用中の『なでしこ3貯蔵庫(Steppy)』
 
  - [基本URL] https://n3s.nadesi.com/
 
 ## 簡単なインストール方法
 
- - [Release](https://github.com/kujirahand/nako3storage/releases)からZIPファイルをダウンロードして解凍。
+ - [Release](https://github.com/kujirahand/Steppy/releases)からZIPファイルをダウンロードして解凍。
  - アーカイブをPHP7以上が動くWebサーバーへアップ。
  - /appフォルダ以下に、`fw_simple`という名前で[php_fw_simple](https://github.com/kujirahand/php_fw_simple)のアーカイブをコピー。
  - dataフォルダを書き込み可能にする。
@@ -21,8 +21,8 @@
 ## 詳細なインストール方法
 
  - SSHでWebサーバーにログインする。
- - `git clone --recursive https://github.com/kujirahand/nako3storage`コマンドを実行し、Gitのリポジトリをcloneする
- - `cd nako3storage`コマンドを実行し、cloneしたディレクトリに移動する
+ - `git clone --recursive https://github.com/kujirahand/Steppy`コマンドを実行し、Gitのリポジトリをcloneする
+ - `cd Steppy`コマンドを実行し、cloneしたディレクトリに移動する
  - `mkdir cache`コマンドを実行し、キャッシュ用のディレクトリを作成する
  - `bash scripts/setup.sh`コマンドを実行する
  - 必要ライブラリのインストール `cd app` そして `composer install`
