@@ -1,4 +1,4 @@
-# legendary
+# PusherChat
 
 ## これは何？
 
