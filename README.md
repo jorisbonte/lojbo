@@ -1,4 +1,4 @@
-# dice
+# kentenee
 
 ## これは何？
 
