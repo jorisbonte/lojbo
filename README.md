@@ -1,4 +1,4 @@
-# Architecture
+# didactice
 
 ## これは何？
 
