@@ -1,4 +1,4 @@
-# memudahkan
+# lojbo
 
 ## これは何？
 
